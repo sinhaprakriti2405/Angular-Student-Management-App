@@ -1,0 +1,34 @@
+*{
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar{
+    width: 200px;
+    background-color: #f8f9fa;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.sidebar a{
+    margin-bottom: 1rem;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.sidebar a.active {
+  color: #007bff;
+}
+
+.content {
+flex-grow: 1;	/* 1 represents a "growth factor" or "proportion." It means this item is allocated one unit of the available free space within the flex container*/
+ padding: 0;
+background-color: #fff;
+}

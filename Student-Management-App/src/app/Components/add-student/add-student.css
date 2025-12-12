@@ -1,0 +1,99 @@
+/* Form container */
+form {
+  width: 420px;                 /* wider form */
+  margin: 30px auto;
+  padding: 30px;                /* more padding */
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #f2f2f2;          /* grey background */
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Spacing between fields */
+form div {
+  margin-bottom: 18px;          /* more spacing */
+}
+
+/* Label styling */
+label {
+  display: inline-block;
+  width: 150px;                 /* more label width */
+  font-weight: bold;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Inputs & selects */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select {
+  width: 210px;                 /* more input width */
+  padding: 8px;                 /* more padding */
+  border: 1px solid #999;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+
+/* Checkbox styling */
+input[type="checkbox"] {
+  width: auto;
+  transform: scale(1.2);        /* slightly larger */
+}
+
+/* Validation borders */
+input.ng-invalid.ng-touched,
+select.ng-invalid.ng-touched {
+  border-color: #cc0000;
+}
+
+input.ng-valid.ng-touched,
+select.ng-valid.ng-touched {
+  border-color: #5ca65c;
+}
+
+/* Error messages */
+small,
+span.validation-error {
+  font-size: 12px;
+  color: #cc0000;
+  display: block;
+  padding-left: 150px;
+  margin-top: 4px;
+}
+
+/* Inline class messages */
+span.inline-message {
+  color: #555;
+  font-size: 13px;
+  margin-left: 8px;
+  font-style: italic;
+}
+
+/* Button styling (grey theme) */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #6c6c6c;    /* grey button */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background-color: #555;       /* darker grey on hover */
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 600;
+}

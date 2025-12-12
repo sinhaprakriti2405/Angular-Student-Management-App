@@ -1,0 +1,71 @@
+<form #studForm="ngForm" (ngSubmit)="onSubmit(studForm)">
+
+  <div>
+    <label>Name:</label><br />
+    <input type="text" name="name" ngModel required minlength="5" />
+    <div *ngIf="studForm.submitted && studForm.controls['name']?.invalid">
+      <small>Name is required.</small>
+    </div>
+
+  </div>
+
+    <div>
+    <label>Class:</label><br />
+    <select name="cLass" ngModel required>
+      <option value="">Select class</option>
+      <option *ngFor="let c of classList" [value]="c">{{ c }}</option>
+    </select>
+
+    <span cLass="inline-message" *ngIf="studForm.value?.cLass === 9">
+        You will appear in board exams soon. All the Best !!
+    </span>
+
+    <span cLass="inline-message" *ngIf="studForm.value?.cLass === 6">
+        Welcome to middle school!
+    </span>
+
+    <span cLass="inline-message" *ngIf="studForm.value?.cLass && studForm.value?.cLass !== 6 && studForm.value?.cLass !== 9">
+        Education and hobby go hand in hand!
+    </span>
+
+
+    <div *ngIf="studForm.submitted && studForm.controls['cLass']?.invalid">
+      <small>Class is required.</small>
+    </div>
+  </div>
+
+  <div>
+    <label>Gender:</label><br />
+    <label><input type="radio" name="gender" ngModel value="Male" required /> Male</label>
+    <label><input type="radio" name="gender" ngModel value="Female" required /> Female</label>
+    <div *ngIf="studForm.submitted && studForm.controls['gender']?.invalid">
+      <small>Gender is required.</small>
+    </div>
+  </div>
+
+
+  <div>
+    <label>Has Hobby?:</label>
+    <input type="checkbox" name="hasHobby" ngModel [ngModel]="false" />
+  </div>
+
+  <div *ngIf="studForm.value?.hasHobby">
+    <label>Hobby:</label><br />
+    <input type="text" name="hobby" ngModel />
+  </div>
+
+  <div>
+    <label>Favourite Subject:</label><br />
+    <select name="favouriteSubject" ngModel>
+      <option value="">-- None --</option>
+      <option *ngFor="let s of subjects" [value]="s">{{ s }}</option>
+    </select>
+  </div>
+
+  <!-- Buttons -->
+  <div>
+    <button type="submit">Save</button>
+    <!-- <button type="button" (click)="studForm.reset({ hasHobby: false })">Reset</button> -->
+  </div>
+</form>
+
